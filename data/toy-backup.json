@@ -1,0 +1,92 @@
+[
+  {
+    "_id": "t101",
+    "name": "Talking Doll",
+    "imgUrl": "https://via.placeholder.com/150",
+    "price": 123,
+    "labels": ["Doll", "Battery Powered", "Baby"],
+    "createdAt": 1631031801011,
+    "inStock": true
+  },
+  {
+    "_id": "t102",
+    "name": "Magic Puzzle",
+    "imgUrl": "https://via.placeholder.com/150",
+    "price": 87,
+    "labels": ["Puzzle", "Art"],
+    "createdAt": 1631052401011,
+    "inStock": false
+  },
+  {
+    "_id": "t103",
+    "name": "Racing Car",
+    "imgUrl": "https://via.placeholder.com/150",
+    "price": 210,
+    "labels": ["On wheels", "Battery Powered"],
+    "createdAt": 1631083001011,
+    "inStock": true
+  },
+  {
+    "_id": "t104",
+    "name": "Art Kit",
+    "imgUrl": "https://via.placeholder.com/150",
+    "price": 150,
+    "labels": ["Art", "Box game"],
+    "createdAt": 1631093601011,
+    "inStock": true
+  },
+  {
+    "_id": "t105",
+    "name": "Outdoor Ball",
+    "imgUrl": "https://via.placeholder.com/150",
+    "price": 75,
+    "labels": ["Outdoor", "On wheels"],
+    "createdAt": 1631104201011,
+    "inStock": false
+  },
+  {
+    "_id": "t106",
+    "name": "Robot",
+    "imgUrl": "https://via.placeholder.com/150",
+    "price": 300,
+    "labels": ["Battery Powered", "Outdoor"],
+    "createdAt": 1631114801011,
+    "inStock": true
+  },
+  {
+    "_id": "t107",
+    "name": "Baby Blocks",
+    "imgUrl": "https://via.placeholder.com/150",
+    "price": 60,
+    "labels": ["Baby", "Box game"],
+    "createdAt": 1631125401011,
+    "inStock": true
+  },
+  {
+    "_id": "t108",
+    "name": "Puzzle Box",
+    "imgUrl": "https://via.placeholder.com/150",
+    "price": 95,
+    "labels": ["Puzzle", "Box game"],
+    "createdAt": 1631136001011,
+    "inStock": false
+  },
+  {
+    "_id": "t109",
+    "name": "Dollhouse",
+    "imgUrl": "https://via.placeholder.com/150",
+    "price": 400,
+    "labels": ["Doll", "Art"],
+    "createdAt": 1631146601011,
+    "inStock": true
+  },
+  {
+    "_id": "t110",
+    "name": "Remote Car",
+    "imgUrl": "https://via.placeholder.com/150",
+    "price": 250,
+    "labels": ["On wheels", "Battery Powered"],
+    "createdAt": 1631157201011,
+    "inStock": true
+  }
+]
